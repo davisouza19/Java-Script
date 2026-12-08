@@ -1,17 +1,12 @@
-let p = document.getElementsByTagName("p")
-function mouseentra(){
-    p[0].style.color = "Blue"
-}
-
-function mousesai(){
-    p[0].style.color = "Black"
+function mouse(elemento, cor){
+    elemento.style.color = cor
 }
 
 function clicou(){
     window.alert("O botão foi clicado")
 }
 
-function c(){
+function foco(){
     let campo = document.getElementById("inputbox")
     campo.value = "focado"
 }

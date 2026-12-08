@@ -9,8 +9,8 @@
 </head>
 <body>
     <h1>Eventos em elementos HTML</h1>
-    <p onmouseenter="mouseentra()" onmouseout="mousesai()">Passe o mouse para mudar a cor do texto</p>
+    <p onmouseenter="mouse(this, 'blue')" onmouseout="mouse(this, 'Black')">Passe o mouse para mudar a cor do texto</p>
     <button onclick="clicou()">Clique aqui</button>
-    <input type="text" name="inputbox" id="inputbox" placeholder="Digite aqui" onfocus="c()">
+    <input type="text" name="inputbox" id="inputbox" placeholder="Digite aqui" onfocus="foco()" onblur="this.value=''">
 </body>
 </html> 
