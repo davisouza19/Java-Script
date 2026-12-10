@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <title>Maniculando classes CSS em JS</title>
+    <style>
+        #meuElemento{
+            width: 300px;
+            height: 300px;
+            background-color: #34db90;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .square{
+            border-radius: 0%;
+        }
+
+        .circle{
+            border-radius: 50%;
+        }
+
+        #mostrador{
+            font-size: larger;
+        }
+    </style>
+</head>
+<body>
+    <div id="meuElemento" class="square"><p id="mostrador"></p></div>
+    <button onclick="tornarCirculo()">Círculo</button>
+    <button onclick="tornarQuadrado()">Quadrado</button>
+    <button onclick="alternarFormato()">Alternar formato</button>
+    <button onclick="verificarClasse()">Verificar classe</button>
+</body>
+</html>
