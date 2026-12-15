@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 003</title>
+    <style>
+        body{
+            height: 200vh;
+        }
+    </style>
+</head>
+<body>
+    <h1>Rolagem para baixo usando a seta limitada em até 10 cliques</h1>
+    <script>
+        let contador = 0
+        function preventScroll(event){
+            contador++
+            if(event.key === "ArrowDown" && contador <= 10){
+                event.preventDefault()
+                console.log("rolagem bloqueada")
+            }
+        }
+        document.addEventListener("keydown", preventScroll)
+    </script>
+</body>
+</html>

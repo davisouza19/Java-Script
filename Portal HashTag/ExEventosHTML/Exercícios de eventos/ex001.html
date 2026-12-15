@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 001</title>
+    <style>
+        #changeColor{
+            background-color: gray;
+            width: 25vw;
+            height: 25vh;
+        }
+    </style>
+</head>
+<body>
+    <div id="changeColor"></div>
+    <script>
+        let div = document.getElementById("changeColor")
+        div.addEventListener("mouseenter", mouseEntra = () => div.style.backgroundColor = "red")
+        div.addEventListener("mouseleave", mouseEntra = () => div.style.backgroundColor = "gray")
+    </script>
+</body>
+</html>
