@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elementos de Formulários em HTML</title>
+    <style>
+        *{
+            margin: 5px;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Elementos de um formulário</h1>
+    <form>
+        <label for="text">Texto:</label> <!--for = qual elemento será associado-->
+        <input type="text" id="text">
+
+        <br>
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha">     
+
+        <br>
+        <label for="Checkbox">Checkbox:</label>
+        <input type="checkbox" id="Checkbox">
+        <br>
+
+        <label for="radio1">Radio 1:</label>
+        <input type="radio" id="radio1" name="radio-grupo">
+        <label for="radio2">Radio 2:</label>
+        <input type="radio" id="radio2" name="radio-grupo">
+
+        <br>
+        <label for="arquivo">File:</label>
+        <input type="file" id="arquivo">
+
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email">
+
+        <br>
+        <label for="numero">Número:</label>
+        <input type="number" id="numero">
+
+        <br>
+        <label for="data">Data:</label>
+        <input type="date" id="data">
+
+        <br>
+        <label for="selecione">Selecione:</label>
+        <select name="grupoSelect" id="selecione">
+            <option value="br">Brasil</option>
+            <option value="eua">Estados Unidos</option>
+            <option value="opt3">Outro</option>
+        </select>
+    </form>
+</body>
+</html>
