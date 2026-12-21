@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: 0.2s;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(228, 228, 228);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main{
+    background-color: white;
+    width: 45%;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.342);
+
+}
+#formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+h1{
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+div{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label{
+    color: rgba(0, 0, 0, 0.699);
+}
+
+input{
+    height: 35px;
+    padding-left: 5px;
+    font-size: 1em;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.234);
+}
+
+button{
+    height: 40px;
+    width: 100%;
+    background-color: rgb(64, 158, 64);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+}
+
+button:hover{
+    background-color: rgb(55, 137, 55);
+}
+
+#output{
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.output-padrao{
+    background-color: rgb(236, 236, 236);
+}
+
+.output-verde{
+    background-color: rgba(0, 255, 0, 0.507);
+}
+
+.output-amarelo{
+    background-color: rgba(255, 255, 0, 0.415);
+}
+
+.output-vermelho{
+    background-color: rgba(255, 0, 0, 0.382);    
+}
