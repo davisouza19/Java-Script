@@ -88,3 +88,7 @@ button:hover{
 .output-vermelho{
     background-color: rgba(255, 0, 0, 0.382);    
 }
+
+.output-laranja{
+    background-color: rgba(255, 149, 0, 0.516);    
+}
